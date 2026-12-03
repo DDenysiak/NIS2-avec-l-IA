@@ -2,7 +2,7 @@
 
 Ce dépôt propose un **guide pratique** destiné à la personne qui, dans une PME ou une ETI française, doit mener son entreprise vers la conformité à la directive **NIS2** sans être spécialiste de la cybersécurité. Il montre comment s'appuyer sur une **IA générative** à chaque étape, avec ses apports et ses limites.
 
-Le guide suit un **cas fictif complet** : **CIM3V**, un centre d'imagerie médicale de 30 personnes, *entité importante* au sens de NIS2. Toute la démarche a été menée avec une IA (Claude), en jouant le rôle d'une salariée non spécialiste. Elle a été relue par un auditeur ISO 27001.
+Le guide suit un **cas fictif complet** : **CIM3V**, un centre d'imagerie médicale de 30 personnes, *entité importante* au sens de NIS2. Toute la démarche a été menée avec une IA (Claude), en jouant le rôle d'une salariée non spécialiste. Elle a été relue par moi-même avec mon expérience en audits ISO27001 et HDS, sans retoucher les propositions de l'IA, seulement en l'orientant.
 
 ## Pour commencer
 ➡️ **[Lire le guide](02-guide/README.md)**
