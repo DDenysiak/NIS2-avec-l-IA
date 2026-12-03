@@ -1,0 +1,11 @@
+# Configuration personnelle de l'éditeur
+.obsidian/
+
+# Suivi interne du projet (non publié)
+JOURNAL.md
+
+# Référentiel ANSSI : licence non précisée, consulter la source officielle
+03-correspondances/sources/
+
+# Relevé brut de l'infrastructure réelle de démonstration
+01-smsi/outils/inventaire-20261203.md
